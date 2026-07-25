@@ -1,5 +1,5 @@
 // ============================================================
-// Nora Vale Portfolio — shared behavior
+// Zayyan Portfolio — shared behavior
 // ============================================================
 
 // Mobile nav toggle
